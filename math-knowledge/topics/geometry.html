@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geometry — Math Knowledge</title>
+  <meta name="description" content="Geometry notes: shapes, angles, area, volume, similarity, and coordinate geometry.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin>
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">∫ math knowledge</a>
+    <nav aria-label="Topic">
+      <a href="#angles">Angles</a>
+      <a href="#triangles">Triangles</a>
+      <a href="#circles">Circles</a>
+      <a href="#coordinate">Coordinate</a>
+    </nav>
+  </header>
+
+  <main class="topic-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span aria-hidden="true"> / </span>
+      <span>Geometry</span>
+    </nav>
+
+    <header class="topic-hero">
+      <p class="eyebrow">Foundation · space &amp; shape</p>
+      <h1>Geometry</h1>
+      <p class="lead">
+        Geometry studies size, shape, position, and angle. You use definitions and logic to prove facts,
+        and formulas to measure lengths, areas, and volumes.
+      </p>
+    </header>
+
+    <aside class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#angles">Angles &amp; lines</a></li>
+        <li><a href="#triangles">Triangles</a></li>
+        <li><a href="#circles">Circles</a></li>
+        <li><a href="#area-volume">Area &amp; volume</a></li>
+        <li><a href="#similarity">Similarity &amp; congruence</a></li>
+        <li><a href="#coordinate">Coordinate geometry</a></li>
+        <li><a href="#examples">Worked examples</a></li>
+        <li><a href="#mistakes">Common mistakes</a></li>
+      </ol>
+    </aside>
+
+    <section id="angles" class="note-section">
+      <h2>1. Angles &amp; lines</h2>
+      <p>
+        Two lines that meet form an angle. Measured in degrees (°) or radians.
+        A full turn is <span class="math">360°</span> or <span class="math">2\pi</span> radians.
+      </p>
+      <ul class="note-list">
+        <li><strong>Complementary:</strong> sum to <span class="math">90°</span></li>
+        <li><strong>Supplementary:</strong> sum to <span class="math">180°</span></li>
+        <li><strong>Vertical angles</strong> (opposite at intersection) are equal</li>
+        <li><strong>Parallel lines</strong> cut by a transversal: alternate interior, corresponding angles match</li>
+      </ul>
+    </section>
+
+    <section id="triangles" class="note-section">
+      <h2>2. Triangles</h2>
+      <p>Angle sum in any triangle:</p>
+      <p class="formula"><span class="math math-block">\angle A + \angle B + \angle C = 180°</span></p>
+
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Pythagorean theorem</h4>
+          <p class="formula"><span class="math math-block">a^2 + b^2 = c^2</span></p>
+          <p class="formula-note">Right triangle only; <span class="math">c</span> is the hypotenuse.</p>
+        </div>
+        <div class="formula-card">
+          <h4>Triangle area</h4>
+          <p class="formula"><span class="math math-block">A = \frac{1}{2} b h</span></p>
+          <p class="formula-note"><span class="math">b</span> = base, <span class="math">h</span> = height perpendicular to base.</p>
+        </div>
+      </div>
+
+      <h3>Special right triangles</h3>
+      <ul class="note-list">
+        <li><strong>45°–45°–90°:</strong> sides <span class="math">1 : 1 : \sqrt{2}</span></li>
+        <li><strong>30°–60°–90°:</strong> sides <span class="math">1 : \sqrt{3} : 2</span></li>
+      </ul>
+    </section>
+
+    <section id="circles" class="note-section">
+      <h2>3. Circles</h2>
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Circumference</h4>
+          <p class="formula"><span class="math math-block">C = 2\pi r</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Area</h4>
+          <p class="formula"><span class="math math-block">A = \pi r^2</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Arc length</h4>
+          <p class="formula"><span class="math math-block">s = \frac{\theta}{360°} \cdot 2\pi r</span></p>
+          <p class="formula-note"><span class="math">\theta</span> in degrees.</p>
+        </div>
+        <div class="formula-card">
+          <h4>Sector area</h4>
+          <p class="formula"><span class="math math-block">A = \frac{\theta}{360°} \cdot \pi r^2</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="area-volume" class="note-section">
+      <h2>4. Area &amp; volume</h2>
+      <table class="rules-table">
+        <thead>
+          <tr>
+            <th>Shape</th>
+            <th>Formula</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Rectangle</td><td><span class="math">A = lw</span></td></tr>
+          <tr><td>Parallelogram</td><td><span class="math">A = bh</span></td></tr>
+          <tr><td>Trapezoid</td><td><span class="math">A = \frac{1}{2}(b_1 + b_2)h</span></td></tr>
+          <tr><td>Prism</td><td><span class="math">V = Bh</span> (base area × height)</td></tr>
+          <tr><td>Cylinder</td><td><span class="math">V = \pi r^2 h</span></td></tr>
+          <tr><td>Sphere</td><td><span class="math">V = \frac{4}{3}\pi r^3</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="similarity" class="note-section">
+      <h2>5. Similarity &amp; congruence</h2>
+      <p>
+        <strong>Congruent</strong> figures are identical in size and shape.
+        <strong>Similar</strong> figures have the same shape; corresponding angles are equal and sides are proportional.
+      </p>
+      <div class="concept-box">
+        <h3>Scale factor</h3>
+        <p>
+          If similarity ratio is <span class="math">k</span>, then
+          lengths scale by <span class="math">k</span>,
+          areas by <span class="math">k^2</span>,
+          volumes by <span class="math">k^3</span>.
+        </p>
+      </div>
+      <h3>Common congruence tests (triangles)</h3>
+      <ul class="note-list">
+        <li>SSS, SAS, ASA, AAS, HL (right triangles)</li>
+      </ul>
+    </section>
+
+    <section id="coordinate" class="note-section">
+      <h2>6. Coordinate geometry</h2>
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Distance</h4>
+          <p class="formula"><span class="math math-block">d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Midpoint</h4>
+          <p class="formula"><span class="math math-block">M = \left(\frac{x_1 + x_2}{2},\ \frac{y_1 + y_2}{2}\right)</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Slope</h4>
+          <p class="formula"><span class="math math-block">m = \frac{y_2 - y_1}{x_2 - x_1}</span></p>
+        </div>
+      </div>
+      <p>
+        Parallel lines: same slope. Perpendicular lines:
+        <span class="math">m_1 m_2 = -1</span> (when neither is vertical).
+      </p>
+    </section>
+
+    <section id="examples" class="note-section">
+      <h2>7. Worked examples</h2>
+
+      <article class="example-box">
+        <h3>Example A — Pythagorean theorem</h3>
+        <p>Right triangle with legs 6 and 8. <strong>Find</strong> hypotenuse <span class="math">c</span>.</p>
+        <ol class="solution-steps">
+          <li><span class="math">c^2 = 6^2 + 8^2 = 36 + 64 = 100</span></li>
+          <li><span class="math">c = 10</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example B — Circle area</h3>
+        <p><strong>Find</strong> area of a circle with radius <span class="math">r = 5</span>.</p>
+        <ol class="solution-steps">
+          <li><span class="math">A = \pi r^2 = 25\pi</span> (exact) or ≈ 78.5 square units</li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example C — Distance</h3>
+        <p><strong>Find</strong> distance between <span class="math">(1, 2)</span> and <span class="math">(4, 6)</span>.</p>
+        <ol class="solution-steps">
+          <li><span class="math">d = \sqrt{(4-1)^2 + (6-2)^2} = \sqrt{9 + 16} = 5</span></li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="mistakes" class="note-section">
+      <h2>8. Common mistakes</h2>
+      <ul class="mistake-list">
+        <li>Using <span class="math">a^2 + b^2 = c^2</span> on non-right triangles.</li>
+        <li>Mixing up radius and diameter in circle formulas.</li>
+        <li>Using slant height where perpendicular height is required for area.</li>
+        <li>Forgetting units² for area and units³ for volume.</li>
+      </ul>
+    </section>
+
+    <footer class="topic-footer">
+      <a class="btn btn-ghost" href="../index.html">← Back to all topics</a>
+      <button type="button" class="btn btn-ghost" id="theme-toggle" aria-pressed="false">Toggle theme</button>
+    </footer>
+  </main>
+
+  <footer class="site-footer">
+    <p>Geometry notes · <span id="year"></span></p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin></script>
+  <script defer src="../math.js"></script>
+  <script defer src="../script.js"></script>
+</body>
+</html>

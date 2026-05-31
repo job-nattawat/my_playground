@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Statistics &amp; Probability — Math Knowledge</title>
+  <meta name="description" content="Statistics notes: descriptive stats, probability rules, combinations, and the normal distribution.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin>
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">∫ math knowledge</a>
+    <nav aria-label="Topic">
+      <a href="#descriptive">Descriptive</a>
+      <a href="#probability">Probability</a>
+      <a href="#normal">Normal</a>
+      <a href="#examples">Examples</a>
+    </nav>
+  </header>
+
+  <main class="topic-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span aria-hidden="true"> / </span>
+      <span>Statistics &amp; Probability</span>
+    </nav>
+
+    <header class="topic-hero">
+      <p class="eyebrow">Applied · data &amp; uncertainty</p>
+      <h1>Statistics &amp; Probability</h1>
+      <p class="lead">
+        Statistics summarizes data and draws conclusions; probability models chance.
+        Together they help you interpret evidence, test claims, and make decisions under uncertainty.
+      </p>
+    </header>
+
+    <aside class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#descriptive">Descriptive statistics</a></li>
+        <li><a href="#probability">Probability basics</a></li>
+        <li><a href="#combinatorics">Counting &amp; combinations</a></li>
+        <li><a href="#normal">Normal distribution</a></li>
+        <li><a href="#examples">Worked examples</a></li>
+        <li><a href="#mistakes">Common mistakes</a></li>
+      </ol>
+    </aside>
+
+    <section id="descriptive" class="note-section">
+      <h2>1. Descriptive statistics</h2>
+      <p>Given data values <span class="math">x_1, x_2, \ldots, x_n</span>:</p>
+
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Mean (average)</h4>
+          <p class="formula"><span class="math math-block">\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Median</h4>
+          <p class="formula-note">Middle value when sorted (average of two middles if <span class="math">n</span> is even).</p>
+        </div>
+        <div class="formula-card">
+          <h4>Sample standard deviation</h4>
+          <p class="formula"><span class="math math-block">s = \sqrt{\frac{\sum (x_i - \bar{x})^2}{n - 1}}</span></p>
+          <p class="formula-note">Use <span class="math">n</span> in denominator for population <span class="math">\sigma</span>.</p>
+        </div>
+        <div class="formula-card">
+          <h4>Variance</h4>
+          <p class="formula"><span class="math math-block">s^2 = \frac{\sum (x_i - \bar{x})^2}{n - 1}</span></p>
+        </div>
+      </div>
+
+      <h3>Five-number summary &amp; IQR</h3>
+      <ul class="note-list">
+        <li>Min, Q1, median, Q3, max</li>
+        <li><span class="math">\text{IQR} = Q_3 - Q_1</span></li>
+        <li>Outlier rule (common): below <span class="math">Q_1 - 1.5\cdot\text{IQR}</span> or above <span class="math">Q_3 + 1.5\cdot\text{IQR}</span></li>
+      </ul>
+    </section>
+
+    <section id="probability" class="note-section">
+      <h2>2. Probability basics</h2>
+      <p>
+        Probability <span class="math">P(A)</span> is a number from 0 to 1.
+        <span class="math">P(A) = \frac{\text{favorable outcomes}}{\text{total outcomes}}</span> when outcomes are equally likely.
+      </p>
+
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Complement</h4>
+          <p class="formula"><span class="math math-block">P(A^c) = 1 - P(A)</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Addition (inclusive)</h4>
+          <p class="formula"><span class="math math-block">P(A \cup B) = P(A) + P(B) - P(A \cap B)</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Conditional</h4>
+          <p class="formula"><span class="math math-block">P(A \mid B) = \frac{P(A \cap B)}{P(B)}</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Independent events</h4>
+          <p class="formula"><span class="math math-block">P(A \cap B) = P(A)\,P(B)</span></p>
+        </div>
+      </div>
+
+      <div class="concept-box">
+        <h3>Expected value</h3>
+        <p class="formula"><span class="math math-block">E(X) = \sum x_i \cdot P(x_i)</span></p>
+        <p>Long-run average if an experiment is repeated many times.</p>
+      </div>
+    </section>
+
+    <section id="combinatorics" class="note-section">
+      <h2>3. Counting &amp; combinations</h2>
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Permutation (order matters)</h4>
+          <p class="formula"><span class="math math-block">P(n,r) = \frac{n!}{(n-r)!}</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Combination (order does not matter)</h4>
+          <p class="formula"><span class="math math-block">\binom{n}{r} = \frac{n!}{r!(n-r)!}</span></p>
+        </div>
+      </div>
+      <p>
+        Use permutations for rankings, passwords with order; combinations for committees, lottery draws, hands of cards.
+      </p>
+    </section>
+
+    <section id="normal" class="note-section">
+      <h2>4. Normal distribution</h2>
+      <p>
+        Many real-world variables are approximately <strong>normal</strong> (bell-shaped), with mean <span class="math">\mu</span>
+        and standard deviation <span class="math">\sigma</span>. Notation: <span class="math">X \sim N(\mu, \sigma^2)</span>.
+      </p>
+
+      <div class="concept-box">
+        <h3>Empirical rule (68–95–99.7)</h3>
+        <ul class="note-list">
+          <li>About <span class="math">68\%</span> within <span class="math">1\sigma</span> of <span class="math">\mu</span></li>
+          <li>About <span class="math">95\%</span> within <span class="math">2\sigma</span></li>
+          <li>About <span class="math">99.7\%</span> within <span class="math">3\sigma</span></li>
+        </ul>
+      </div>
+
+      <h3>Standardizing (z-score)</h3>
+      <p class="formula"><span class="math math-block">z = \frac{x - \mu}{\sigma}</span></p>
+      <p>
+        <span class="math">z</span> tells how many standard deviations <span class="math">x</span> is from the mean.
+        Use z-tables or technology to find <span class="math">P(Z \leq z)</span>.
+      </p>
+    </section>
+
+    <section id="examples" class="note-section">
+      <h2>5. Worked examples</h2>
+
+      <article class="example-box">
+        <h3>Example A — Mean</h3>
+        <p>Data: 4, 7, 7, 10. <strong>Find</strong> the mean.</p>
+        <ol class="solution-steps">
+          <li><span class="math">\bar{x} = \frac{4 + 7 + 7 + 10}{4} = \frac{28}{4} = 7</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example B — Simple probability</h3>
+        <p>Fair die rolled once. <strong>Find</strong> <span class="math">P(\text{even})</span>.</p>
+        <ol class="solution-steps">
+          <li>Even outcomes: 2, 4, 6 → 3 out of 6</li>
+          <li><span class="math">P(\text{even}) = \frac{3}{6} = \frac{1}{2}</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example C — Combination</h3>
+        <p><strong>How many</strong> ways to choose 3 students from 10?</p>
+        <ol class="solution-steps">
+          <li><span class="math">\binom{10}{3} = \frac{10!}{3!\,7!} = \frac{10 \cdot 9 \cdot 8}{3 \cdot 2 \cdot 1} = 120</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example D — z-score</h3>
+        <p>Test scores are <span class="math">N(70, 10^2)</span>. <strong>Find</strong> z for score 85.</p>
+        <ol class="solution-steps">
+          <li><span class="math">z = \frac{85 - 70}{10} = 1.5</span></li>
+          <li>Score is 1.5 standard deviations above the mean.</li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="mistakes" class="note-section">
+      <h2>6. Common mistakes</h2>
+      <ul class="mistake-list">
+        <li>Confusing mean and median on skewed data — report both when shape matters.</li>
+        <li>Using permutation when combination is needed (or vice versa).</li>
+        <li>Assuming independence without justification (e.g. drawing without replacement).</li>
+        <li>Mixing up <span class="math">P(A \mid B)</span> and <span class="math">P(B \mid A)</span>.</li>
+        <li>Forgetting that normal models may not fit all data sets.</li>
+      </ul>
+    </section>
+
+    <footer class="topic-footer">
+      <a class="btn btn-ghost" href="../index.html">← Back to all topics</a>
+      <button type="button" class="btn btn-ghost" id="theme-toggle" aria-pressed="false">Toggle theme</button>
+    </footer>
+  </main>
+
+  <footer class="site-footer">
+    <p>Statistics notes · <span id="year"></span></p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin></script>
+  <script defer src="../math.js"></script>
+  <script defer src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Knowledge — Notes &amp; Reference</title>
+  <meta name="description" content="Clear math notes, formulas, and explanations from a private tutor — built for students to review anytime.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin>
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#">∫ math knowledge</a>
+    <nav aria-label="Main">
+      <a href="#topics">Topics</a>
+      <a href="#reference">Reference</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Math tutor · study notes</p>
+      <h1>Your place to keep<br>math clear.</h1>
+      <p class="lead">
+        I built this site to collect the explanations, formulas, and problem patterns
+        I use in tutoring — so you can review between sessions and build real understanding,
+        not just memorize steps.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#topics">Browse topics</a>
+        <a class="btn btn-ghost" href="#reference">Quick reference</a>
+      </div>
+      <div class="hero-tags" aria-label="Subject areas">
+        <span>algebra</span>
+        <span>geometry</span>
+        <span>trigonometry</span>
+        <span>calculus</span>
+        <span>statistics</span>
+      </div>
+    </section>
+
+    <section id="topics" class="panel">
+      <div class="panel-label">01 / Topics</div>
+      <h2>Knowledge by subject</h2>
+      <p class="panel-intro">
+        Each topic grows over time with definitions, worked examples, and common mistakes to avoid.
+        More notes are added as we cover them in lessons.
+      </p>
+      <div class="cards">
+        <article class="card card--linked">
+          <span class="card-level">foundation · notes available</span>
+          <h3>Algebra</h3>
+          <p>Equations, inequalities, functions, and factoring — the language of most later math.</p>
+          <ul class="topic-list">
+            <li>Linear &amp; quadratic equations</li>
+            <li>Systems of equations</li>
+            <li>Polynomials &amp; rational expressions</li>
+          </ul>
+          <a class="card-link" href="topics/algebra.html">Read algebra notes →</a>
+        </article>
+        <article class="card card--linked">
+          <span class="card-level">foundation · notes available</span>
+          <h3>Geometry</h3>
+          <p>Shapes, angles, proofs, and coordinate geometry for spatial reasoning.</p>
+          <ul class="topic-list">
+            <li>Triangles, circles, area &amp; volume</li>
+            <li>Similarity &amp; congruence</li>
+            <li>Coordinate proofs</li>
+          </ul>
+          <a class="card-link" href="topics/geometry.html">Read geometry notes →</a>
+        </article>
+        <article class="card card--linked">
+          <span class="card-level">intermediate · notes available</span>
+          <h3>Trigonometry</h3>
+          <p>Ratios, identities, and the unit circle — connecting angles to real measurements.</p>
+          <ul class="topic-list">
+            <li>SOH-CAH-TOA &amp; unit circle</li>
+            <li>Graphs of sin, cos, tan</li>
+            <li>Identities &amp; solving trig equations</li>
+          </ul>
+          <a class="card-link" href="topics/trigonometry.html">Read trigonometry notes →</a>
+        </article>
+        <article class="card card--linked">
+          <span class="card-level">advanced · notes available</span>
+          <h3>Calculus</h3>
+          <p>Limits, derivatives, and integrals — rates of change and accumulation.</p>
+          <ul class="topic-list">
+            <li>Limits &amp; continuity</li>
+            <li>Derivatives &amp; applications</li>
+            <li>Integrals &amp; area under curves</li>
+          </ul>
+          <a class="card-link" href="topics/calculus.html">Read calculus notes →</a>
+        </article>
+        <article class="card card--linked">
+          <span class="card-level">applied · notes available</span>
+          <h3>Statistics &amp; probability</h3>
+          <p>Data summaries, distributions, and reasoning under uncertainty.</p>
+          <ul class="topic-list">
+            <li>Mean, median, standard deviation</li>
+            <li>Probability rules &amp; combinations</li>
+            <li>Normal distribution basics</li>
+          </ul>
+          <a class="card-link" href="topics/statistics.html">Read statistics notes →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="reference" class="panel">
+      <div class="panel-label">02 / Quick reference</div>
+      <h2>Formulas worth knowing</h2>
+      <p class="panel-intro">
+        Handy reminders — always pair these with understanding <em>why</em> they work, not just when to plug in.
+      </p>
+      <div class="formula-grid">
+        <div class="formula-card">
+          <h4>Quadratic formula</h4>
+          <p class="formula"><span class="math math-block">x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}</span></p>
+          <p class="formula-note">For <span class="math">ax^2 + bx + c = 0</span>, when factoring is messy.</p>
+        </div>
+        <div class="formula-card">
+          <h4>Pythagorean theorem</h4>
+          <p class="formula"><span class="math math-block">a^2 + b^2 = c^2</span></p>
+          <p class="formula-note">Right triangle with legs <span class="math">a</span>, <span class="math">b</span> and hypotenuse <span class="math">c</span>.</p>
+        </div>
+        <div class="formula-card">
+          <h4>Slope</h4>
+          <p class="formula"><span class="math math-block">m = \frac{y_2 - y_1}{x_2 - x_1}</span></p>
+          <p class="formula-note">Rise over run between two points.</p>
+        </div>
+        <div class="formula-card">
+          <h4>Derivative power rule</h4>
+          <p class="formula"><span class="math math-block">\frac{d}{dx}(x^n) = n x^{n-1}</span></p>
+          <p class="formula-note">First step for many calculus problems.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="panel">
+      <div class="panel-label">03 / About</div>
+      <h2>How I use this with students</h2>
+      <div class="about-grid">
+        <div>
+          <p>
+            I’m a math tutor. In sessions we work through problems together; on this site I keep
+            the written side — definitions, steps, and patterns — so nothing important disappears
+            after the hour ends.
+          </p>
+          <p>
+            The goal is always the same: understand the idea, then practice until it feels natural.
+            These notes are living documents; they improve as students ask better questions.
+          </p>
+        </div>
+        <aside class="study-tips">
+          <h3>Study habits that help</h3>
+          <ol>
+            <li>Redo one example from each lesson without looking at notes.</li>
+            <li>Explain the steps out loud — if you can teach it, you know it.</li>
+            <li>Mark what felt fuzzy; bring those to our next session.</li>
+            <li>Sleep on hard problems — your brain keeps working offline.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact" class="panel panel-contact">
+      <div class="panel-label">04 / Contact</div>
+      <h2>Questions or tutoring?</h2>
+      <p>
+        Students: use this site to review between lessons. Parents or new students:
+        reach out to discuss goals, schedule, and how we can work together.
+      </p>
+      <p class="contact-placeholder">
+        Add your email or booking link here when you’re ready —
+        e.g. <code>your.email@example.com</code> or a Calendly link.
+      </p>
+      <button type="button" class="btn btn-ghost" id="theme-toggle" aria-pressed="false">
+        Toggle light / dark theme
+      </button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Math knowledge hub · <span id="year"></span></p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin></script>
+  <script defer src="math.js"></script>
+  <script defer src="script.js"></script>
+</body>
+</html>

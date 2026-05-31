@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trigonometry — Math Knowledge</title>
+  <meta name="description" content="Trigonometry notes: ratios, unit circle, identities, graphs, and solving trig equations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin>
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">∫ math knowledge</a>
+    <nav aria-label="Topic">
+      <a href="#ratios">Ratios</a>
+      <a href="#unitcircle">Unit circle</a>
+      <a href="#identities">Identities</a>
+      <a href="#examples">Examples</a>
+    </nav>
+  </header>
+
+  <main class="topic-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span aria-hidden="true"> / </span>
+      <span>Trigonometry</span>
+    </nav>
+
+    <header class="topic-hero">
+      <p class="eyebrow">Intermediate · angles &amp; cycles</p>
+      <h1>Trigonometry</h1>
+      <p class="lead">
+        Trigonometry links angles to side ratios in triangles and extends to circular motion,
+        waves, and periodic functions — essential for physics, engineering, and calculus.
+      </p>
+    </header>
+
+    <aside class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#ratios">Right-triangle ratios</a></li>
+        <li><a href="#unitcircle">Unit circle</a></li>
+        <li><a href="#graphs">Graphs</a></li>
+        <li><a href="#identities">Identities</a></li>
+        <li><a href="#solving">Solving equations</a></li>
+        <li><a href="#examples">Worked examples</a></li>
+        <li><a href="#mistakes">Common mistakes</a></li>
+      </ol>
+    </aside>
+
+    <section id="ratios" class="note-section">
+      <h2>1. Right-triangle ratios (SOH-CAH-TOA)</h2>
+      <p>For angle <span class="math">\theta</span> in a right triangle:</p>
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Sine</h4>
+          <p class="formula"><span class="math math-block">\sin\theta = \frac{\text{opposite}}{\text{hypotenuse}}</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Cosine</h4>
+          <p class="formula"><span class="math math-block">\cos\theta = \frac{\text{adjacent}}{\text{hypotenuse}}</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Tangent</h4>
+          <p class="formula"><span class="math math-block">\tan\theta = \frac{\text{opposite}}{\text{adjacent}}</span></p>
+        </div>
+      </div>
+      <p>
+        Reciprocals: <span class="math">\csc = \frac{1}{\sin}</span>,
+        <span class="math">\sec = \frac{1}{\cos}</span>,
+        <span class="math">\cot = \frac{1}{\tan}</span>.
+      </p>
+    </section>
+
+    <section id="unitcircle" class="note-section">
+      <h2>2. Unit circle</h2>
+      <p>
+        On the unit circle, a point at angle <span class="math">\theta</span> (from positive <span class="math">x</span>-axis) has coordinates
+        <span class="math">(\cos\theta,\ \sin\theta)</span>.
+      </p>
+
+      <h3>Special angles (radians)</h3>
+      <table class="rules-table">
+        <thead>
+          <tr>
+            <th><span class="math">\theta</span></th>
+            <th><span class="math">\sin\theta</span></th>
+            <th><span class="math">\cos\theta</span></th>
+            <th><span class="math">\tan\theta</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="math">0</span></td><td><span class="math">0</span></td><td><span class="math">1</span></td><td><span class="math">0</span></td></tr>
+          <tr><td><span class="math">\frac{\pi}{6}</span></td><td><span class="math">\frac{1}{2}</span></td><td><span class="math">\frac{\sqrt{3}}{2}</span></td><td><span class="math">\frac{\sqrt{3}}{3}</span></td></tr>
+          <tr><td><span class="math">\frac{\pi}{4}</span></td><td><span class="math">\frac{\sqrt{2}}{2}</span></td><td><span class="math">\frac{\sqrt{2}}{2}</span></td><td><span class="math">1</span></td></tr>
+          <tr><td><span class="math">\frac{\pi}{3}</span></td><td><span class="math">\frac{\sqrt{3}}{2}</span></td><td><span class="math">\frac{1}{2}</span></td><td><span class="math">\sqrt{3}</span></td></tr>
+          <tr><td><span class="math">\frac{\pi}{2}</span></td><td><span class="math">1</span></td><td><span class="math">0</span></td><td><span class="math">\text{undefined}</span></td></tr>
+        </tbody>
+      </table>
+
+      <div class="concept-box">
+        <h3>Radians</h3>
+        <p>
+          <span class="math">180° = \pi</span> radians.
+          Convert: <span class="math">\text{radians} = \frac{\pi}{180°} \times \text{degrees}</span>.
+        </p>
+      </div>
+    </section>
+
+    <section id="graphs" class="note-section">
+      <h2>3. Graphs</h2>
+      <p>General forms (period and shift):</p>
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Sine</h4>
+          <p class="formula"><span class="math math-block">y = a\sin(b(x - c)) + d</span></p>
+          <p class="formula-note">Period <span class="math">\frac{2\pi}{|b|}</span>, amplitude <span class="math">|a|</span>.</p>
+        </div>
+        <div class="formula-card">
+          <h4>Cosine</h4>
+          <p class="formula"><span class="math math-block">y = a\cos(b(x - c)) + d</span></p>
+        </div>
+      </div>
+      <ul class="note-list">
+        <li><span class="math">\sin x</span> passes through origin; <span class="math">\cos x</span> has maximum at <span class="math">x = 0</span>.</li>
+        <li><span class="math">\tan x</span> has vertical asymptotes where <span class="math">\cos x = 0</span>.</li>
+      </ul>
+    </section>
+
+    <section id="identities" class="note-section">
+      <h2>4. Key identities</h2>
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Pythagorean</h4>
+          <p class="formula"><span class="math math-block">\sin^2\theta + \cos^2\theta = 1</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Quotient</h4>
+          <p class="formula"><span class="math math-block">\tan\theta = \frac{\sin\theta}{\cos\theta}</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Angle sum (sine)</h4>
+          <p class="formula"><span class="math math-block">\sin(\alpha \pm \beta) = \sin\alpha\cos\beta \pm \cos\alpha\sin\beta</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Angle sum (cosine)</h4>
+          <p class="formula"><span class="math math-block">\cos(\alpha \pm \beta) = \cos\alpha\cos\beta \mp \sin\alpha\sin\beta</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Double angle</h4>
+          <p class="formula"><span class="math math-block">\sin(2\theta) = 2\sin\theta\cos\theta</span></p>
+          <p class="formula"><span class="math math-block">\cos(2\theta) = \cos^2\theta - \sin^2\theta</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="solving" class="note-section">
+      <h2>5. Solving trig equations</h2>
+      <ol class="note-list">
+        <li>Isolate the trig function (e.g. get <span class="math">\sin x = \frac{1}{2}</span>).</li>
+        <li>Find reference angle in the first quadrant.</li>
+        <li>Use symmetry: sine positive in QI and QII; cosine positive in QI and QIV; etc.</li>
+        <li>Add period: solutions repeat every <span class="math">2\pi</span> for sin/cos, <span class="math">\pi</span> for tan.</li>
+      </ol>
+      <p class="formula"><span class="math math-block">\sin x = k \Rightarrow x = \arcsin(k) + 2\pi n \ \text{or}\ \pi - \arcsin(k) + 2\pi n</span></p>
+    </section>
+
+    <section id="examples" class="note-section">
+      <h2>6. Worked examples</h2>
+
+      <article class="example-box">
+        <h3>Example A — Find a ratio</h3>
+        <p>Right triangle: opposite = 5, hypotenuse = 13. <strong>Find</strong> <span class="math">\sin\theta</span>.</p>
+        <ol class="solution-steps">
+          <li><span class="math">\sin\theta = \frac{5}{13}</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example B — Exact value</h3>
+        <p><strong>Evaluate</strong> <span class="math">\cos\left(\frac{\pi}{3}\right)</span></p>
+        <ol class="solution-steps">
+          <li>From unit circle: <span class="math">\cos\left(\frac{\pi}{3}\right) = \frac{1}{2}</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example C — Solve on <span class="math">[0, 2\pi)</span></h3>
+        <p><strong>Solve</strong> <span class="math">2\cos x - 1 = 0</span></p>
+        <ol class="solution-steps">
+          <li><span class="math">\cos x = \frac{1}{2}</span></li>
+          <li>Reference angle <span class="math">\frac{\pi}{3}</span>; cosine positive in QI and QIV</li>
+          <li><span class="math">x = \frac{\pi}{3},\ \frac{5\pi}{3}</span></li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="mistakes" class="note-section">
+      <h2>7. Common mistakes</h2>
+      <ul class="mistake-list">
+        <li>Using SOH-CAH-TOA on non-right triangles without dropping an altitude first.</li>
+        <li>Calculator in wrong mode (degrees vs radians).</li>
+        <li>Forgetting <strong>all</strong> solutions in an interval when solving trig equations.</li>
+        <li>Sign errors in quadrants — sketch the unit circle.</li>
+      </ul>
+    </section>
+
+    <footer class="topic-footer">
+      <a class="btn btn-ghost" href="../index.html">← Back to all topics</a>
+      <button type="button" class="btn btn-ghost" id="theme-toggle" aria-pressed="false">Toggle theme</button>
+    </footer>
+  </main>
+
+  <footer class="site-footer">
+    <p>Trigonometry notes · <span id="year"></span></p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin></script>
+  <script defer src="../math.js"></script>
+  <script defer src="../script.js"></script>
+</body>
+</html>

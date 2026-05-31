@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Algebra — Math Knowledge</title>
+  <meta name="description" content="Algebra notes: equations, inequalities, functions, factoring, and worked examples.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin>
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">∫ math knowledge</a>
+    <nav aria-label="Topic">
+      <a href="#equations">Equations</a>
+      <a href="#functions">Functions</a>
+      <a href="#factoring">Factoring</a>
+      <a href="#examples">Examples</a>
+    </nav>
+  </header>
+
+  <main class="topic-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span aria-hidden="true"> / </span>
+      <span>Algebra</span>
+    </nav>
+
+    <header class="topic-hero">
+      <p class="eyebrow">Foundation · symbols &amp; structure</p>
+      <h1>Algebra</h1>
+      <p class="lead">
+        Algebra is the language of patterns: you manipulate symbols to describe relationships,
+        solve for unknowns, and model real situations with equations and functions.
+      </p>
+    </header>
+
+    <aside class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#equations">Linear &amp; quadratic equations</a></li>
+        <li><a href="#systems">Systems of equations</a></li>
+        <li><a href="#inequalities">Inequalities</a></li>
+        <li><a href="#functions">Functions</a></li>
+        <li><a href="#factoring">Factoring &amp; polynomials</a></li>
+        <li><a href="#examples">Worked examples</a></li>
+        <li><a href="#mistakes">Common mistakes</a></li>
+      </ol>
+    </aside>
+
+    <section id="equations" class="note-section">
+      <h2>1. Linear &amp; quadratic equations</h2>
+      <p>
+        A <strong>linear equation</strong> in one variable has the form
+        <span class="math">ax + b = 0</span> (with <span class="math">a \neq 0</span>).
+        Isolate <span class="math">x</span> by undoing operations in reverse order.
+      </p>
+
+      <div class="formula-card">
+        <h4>Quadratic formula</h4>
+        <p class="formula"><span class="math math-block">x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}</span></p>
+        <p class="formula-note">For <span class="math">ax^2 + bx + c = 0</span>, <span class="math">a \neq 0</span>.</p>
+      </div>
+
+      <h3>Discriminant</h3>
+      <p>
+        <span class="math">\Delta = b^2 - 4ac</span> tells you about roots:
+      </p>
+      <ul class="note-list">
+        <li><span class="math">\Delta &gt; 0</span> → two distinct real roots</li>
+        <li><span class="math">\Delta = 0</span> → one repeated real root</li>
+        <li><span class="math">\Delta &lt; 0</span> → no real roots (complex roots in advanced courses)</li>
+      </ul>
+
+      <div class="concept-box">
+        <h3>Vertex form</h3>
+        <p class="formula"><span class="math math-block">y = a(x - h)^2 + k</span></p>
+        <p>Vertex at <span class="math">(h, k)</span>. Useful for graphing parabolas and finding max/min.</p>
+      </div>
+    </section>
+
+    <section id="systems" class="note-section">
+      <h2>2. Systems of equations</h2>
+      <p>
+        A system is two or more equations with the same variables. A solution satisfies <em>all</em> equations at once.
+      </p>
+
+      <h3>Methods</h3>
+      <ul class="note-list">
+        <li><strong>Substitution:</strong> solve one equation for a variable, plug into the other.</li>
+        <li><strong>Elimination:</strong> add or subtract equations to cancel a variable.</li>
+        <li><strong>Graphing:</strong> intersection point of the lines is the solution (if it exists).</li>
+      </ul>
+
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Two lines</h4>
+          <p class="formula"><span class="math math-block">\begin{cases} y = m_1 x + b_1 \\ y = m_2 x + b_2 \end{cases}</span></p>
+          <p class="formula-note">Parallel lines (<span class="math">m_1 = m_2</span>, different intercepts) → no solution.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="inequalities" class="note-section">
+      <h2>3. Inequalities</h2>
+      <p>
+        Solve like equations, but <strong>flip the inequality sign</strong> when you multiply or divide by a negative number.
+      </p>
+      <ul class="note-list">
+        <li><span class="math">x &gt; 3</span> means all numbers to the right of 3 on a number line.</li>
+        <li><span class="math">|x| &lt; a</span> means <span class="math">-a &lt; x &lt; a</span> (distance from 0 less than <span class="math">a</span>).</li>
+        <li><span class="math">|x| &gt; a</span> means <span class="math">x &lt; -a</span> or <span class="math">x &gt; a</span>.</li>
+      </ul>
+    </section>
+
+    <section id="functions" class="note-section">
+      <h2>4. Functions</h2>
+      <p>
+        A function assigns exactly one output to each input. Notation:
+        <span class="math">f(x)</span> means “the value of <span class="math">f</span> at <span class="math">x</span>.”
+      </p>
+
+      <table class="rules-table">
+        <thead>
+          <tr>
+            <th>Parent function</th>
+            <th>Key feature</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="math">f(x) = x</span></td><td>Line through origin, slope 1</td></tr>
+          <tr><td><span class="math">f(x) = x^2</span></td><td>Parabola, vertex at origin</td></tr>
+          <tr><td><span class="math">f(x) = |x|</span></td><td>V-shape, vertex at origin</td></tr>
+          <tr><td><span class="math">f(x) = \sqrt{x}</span></td><td>Domain <span class="math">x \geq 0</span></td></tr>
+        </tbody>
+      </table>
+
+      <h3>Transformations</h3>
+      <p>Starting from <span class="math">f(x)</span>:</p>
+      <ul class="note-list">
+        <li><span class="math">f(x) + k</span> → shift up <span class="math">k</span></li>
+        <li><span class="math">f(x - h)</span> → shift right <span class="math">h</span></li>
+        <li><span class="math">a f(x)</span> → vertical stretch by <span class="math">|a|</span></li>
+      </ul>
+    </section>
+
+    <section id="factoring" class="note-section">
+      <h2>5. Factoring &amp; polynomials</h2>
+      <p>Factoring rewrites an expression as a product — it simplifies solving and reveals zeros.</p>
+
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Difference of squares</h4>
+          <p class="formula"><span class="math math-block">a^2 - b^2 = (a - b)(a + b)</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Perfect square</h4>
+          <p class="formula"><span class="math math-block">a^2 \pm 2ab + b^2 = (a \pm b)^2</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Sum / difference of cubes</h4>
+          <p class="formula"><span class="math math-block">a^3 \pm b^3 = (a \pm b)(a^2 \mp ab + b^2)</span></p>
+        </div>
+      </div>
+
+      <h3>Rational expressions</h3>
+      <p>
+        A rational expression is a fraction with polynomials. Exclude values that make the denominator zero.
+        Simplify by factoring and canceling common factors (only when factors are not zero).
+      </p>
+    </section>
+
+    <section id="examples" class="note-section">
+      <h2>6. Worked examples</h2>
+
+      <article class="example-box">
+        <h3>Example A — Linear equation</h3>
+        <p><strong>Solve</strong> <span class="math">3x - 7 = 11</span></p>
+        <ol class="solution-steps">
+          <li>Add 7: <span class="math">3x = 18</span></li>
+          <li>Divide by 3: <span class="math">x = 6</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example B — Quadratic by factoring</h3>
+        <p><strong>Solve</strong> <span class="math">x^2 - 5x + 6 = 0</span></p>
+        <ol class="solution-steps">
+          <li>Factor: <span class="math">(x - 2)(x - 3) = 0</span></li>
+          <li>Roots: <span class="math">x = 2</span> or <span class="math">x = 3</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example C — System (elimination)</h3>
+        <p><strong>Solve</strong> <span class="math">2x + y = 7</span> and <span class="math">x - y = 2</span></p>
+        <ol class="solution-steps">
+          <li>Add equations: <span class="math">3x = 9 \Rightarrow x = 3</span></li>
+          <li>Substitute: <span class="math">3 - y = 2 \Rightarrow y = 1</span></li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="mistakes" class="note-section">
+      <h2>7. Common mistakes</h2>
+      <ul class="mistake-list">
+        <li><strong>Sign errors</strong> when distributing negatives: <span class="math">-(x - 3) = -x + 3</span>, not <span class="math">-x - 3</span>.</li>
+        <li><strong>Dividing by zero</strong> or canceling terms (not factors): <span class="math">x</span> in numerator and denominator is not always valid.</li>
+        <li><strong>Forgetting ±</strong> when taking square roots: <span class="math">x^2 = 9</span> gives <span class="math">x = \pm 3</span>.</li>
+        <li><strong>Inequality flip</strong> only when multiplying/dividing by a negative.</li>
+      </ul>
+    </section>
+
+    <footer class="topic-footer">
+      <a class="btn btn-ghost" href="../index.html">← Back to all topics</a>
+      <button type="button" class="btn btn-ghost" id="theme-toggle" aria-pressed="false">Toggle theme</button>
+    </footer>
+  </main>
+
+  <footer class="site-footer">
+    <p>Algebra notes · <span id="year"></span></p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin></script>
+  <script defer src="../math.js"></script>
+  <script defer src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculus — Math Knowledge</title>
+  <meta name="description" content="Calculus notes: limits, derivatives, integrals, and worked examples for tutoring review.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin>
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">∫ math knowledge</a>
+    <nav aria-label="Topic">
+      <a href="#limits">Limits</a>
+      <a href="#derivatives">Derivatives</a>
+      <a href="#integrals">Integrals</a>
+      <a href="#examples">Examples</a>
+    </nav>
+  </header>
+
+  <main class="topic-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span aria-hidden="true"> / </span>
+      <span>Calculus</span>
+    </nav>
+
+    <header class="topic-hero">
+      <p class="eyebrow">Advanced · rates &amp; accumulation</p>
+      <h1>Calculus</h1>
+      <p class="lead">
+        Calculus studies change: how fast something moves (derivatives) and how much builds up over time (integrals).
+        Limits connect both ideas — they describe what a function approaches, even when it never quite gets there.
+      </p>
+    </header>
+
+    <aside class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#limits">Limits &amp; continuity</a></li>
+        <li><a href="#derivatives">Derivatives</a></li>
+        <li><a href="#integrals">Integrals</a></li>
+        <li><a href="#ftc">Fundamental Theorem</a></li>
+        <li><a href="#examples">Worked examples</a></li>
+        <li><a href="#mistakes">Common mistakes</a></li>
+      </ol>
+    </aside>
+
+    <section id="limits" class="note-section">
+      <h2>1. Limits &amp; continuity</h2>
+      <p>
+        The limit of <span class="math">f(x)</span> as <span class="math">x</span> approaches <span class="math">a</span>
+        is the value <span class="math">f(x)</span> gets closer to — not necessarily <span class="math">f(a)</span> itself.
+        We write: <span class="math">\lim_{x \to a} f(x) = L</span>.
+      </p>
+
+      <div class="concept-box">
+        <h3>Intuition</h3>
+        <p>
+          Imagine walking along a curve toward <span class="math">x = 2</span>. The limit asks:
+          “What <span class="math">y</span>-value are we heading toward?”
+          The function might have a hole at <span class="math">x = 2</span>; the limit can still exist.
+        </p>
+      </div>
+
+      <h3>Key limit rules</h3>
+      <ul class="note-list">
+        <li><span class="math">\lim (f \pm g) = \lim f \pm \lim g</span></li>
+        <li><span class="math">\lim (f \cdot g) = (\lim f)(\lim g)</span></li>
+        <li><span class="math">\lim \frac{f}{g} = \frac{\lim f}{\lim g}</span>, if <span class="math">\lim g \neq 0</span></li>
+      </ul>
+
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Important limit</h4>
+          <p class="formula"><span class="math math-block">\lim_{x \to 0} \frac{\sin x}{x} = 1</span></p>
+          <p class="formula-note">Used in many trig derivative proofs.</p>
+        </div>
+        <div class="formula-card">
+          <h4>Continuity at a</h4>
+          <p class="formula"><span class="math math-block">\lim_{x \to a} f(x) = f(a)</span></p>
+          <p class="formula-note">No breaks, jumps, or holes at that point.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="derivatives" class="note-section">
+      <h2>2. Derivatives</h2>
+      <p>
+        The derivative <span class="math">f'(x)</span> is the <strong>instantaneous rate of change</strong> of
+        <span class="math">f</span> at <span class="math">x</span>.
+        Geometrically, it is the slope of the tangent line to the curve at that point.
+      </p>
+
+      <div class="formula-card formula-card--highlight">
+        <h4>Definition (first principles)</h4>
+        <p class="formula"><span class="math math-block">f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}</span></p>
+        <p class="formula-note">Use this definition when proving rules or when a problem says “from first principles.”</p>
+      </div>
+
+      <h3>Derivative rules (memorize these)</h3>
+      <table class="rules-table">
+        <thead>
+          <tr>
+            <th>Function</th>
+            <th>Derivative</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="math">x^n</span></td><td><span class="math">n x^{n-1}</span></td></tr>
+          <tr><td><span class="math">\sin x</span></td><td><span class="math">\cos x</span></td></tr>
+          <tr><td><span class="math">\cos x</span></td><td><span class="math">-\sin x</span></td></tr>
+          <tr><td><span class="math">e^x</span></td><td><span class="math">e^x</span></td></tr>
+          <tr><td><span class="math">\ln x</span></td><td><span class="math">\frac{1}{x}</span></td></tr>
+        </tbody>
+      </table>
+
+      <h3>Combination rules</h3>
+      <div class="formula-grid formula-grid--compact">
+        <div class="formula-card">
+          <h4>Product rule</h4>
+          <p class="formula"><span class="math math-block">(fg)' = f'g + fg'</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Quotient rule</h4>
+          <p class="formula"><span class="math math-block">\left(\frac{f}{g}\right)' = \frac{f'g - fg'}{g^2}</span></p>
+        </div>
+        <div class="formula-card">
+          <h4>Chain rule</h4>
+          <p class="formula"><span class="math math-block">\frac{d}{dx} f(g(x)) = f'(g(x)) \cdot g'(x)</span></p>
+          <p class="formula-note">“Derivative of outside × derivative of inside.”</p>
+        </div>
+      </div>
+
+      <h3>Applications</h3>
+      <ul class="note-list">
+        <li><strong>Velocity:</strong> if <span class="math">s(t)</span> is position, then <span class="math">v(t) = s'(t)</span> and <span class="math">a(t) = v'(t)</span>.</li>
+        <li><strong>Critical points:</strong> set <span class="math">f'(x) = 0</span> or undefined to find candidates for max/min.</li>
+        <li><strong>Increasing/decreasing:</strong> <span class="math">f' &gt; 0</span> → increasing; <span class="math">f' &lt; 0</span> → decreasing.</li>
+        <li><strong>Concavity:</strong> <span class="math">f'' &gt; 0</span> → concave up; <span class="math">f'' &lt; 0</span> → concave down.</li>
+      </ul>
+    </section>
+
+    <section id="integrals" class="note-section">
+      <h2>3. Integrals</h2>
+      <p>
+        Integration reverses differentiation. An <strong>antiderivative</strong> <span class="math">F</span> of
+        <span class="math">f</span> satisfies <span class="math">F'(x) = f(x)</span>.
+        The indefinite integral <span class="math">\int f(x)\,dx = F(x) + C</span> includes the constant
+        of integration <span class="math">C</span>.
+      </p>
+
+      <h3>Basic antiderivatives</h3>
+      <table class="rules-table">
+        <thead>
+          <tr>
+            <th><span class="math">f(x)</span></th>
+            <th><span class="math">\int f(x)\,dx</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="math">x^n \ (n \neq -1)</span></td><td><span class="math">\frac{x^{n+1}}{n+1} + C</span></td></tr>
+          <tr><td><span class="math">\frac{1}{x}</span></td><td><span class="math">\ln|x| + C</span></td></tr>
+          <tr><td><span class="math">e^x</span></td><td><span class="math">e^x + C</span></td></tr>
+          <tr><td><span class="math">\cos x</span></td><td><span class="math">\sin x + C</span></td></tr>
+          <tr><td><span class="math">\sin x</span></td><td><span class="math">-\cos x + C</span></td></tr>
+        </tbody>
+      </table>
+
+      <h3>Definite integral &amp; area</h3>
+      <p>
+        The definite integral from <span class="math">a</span> to <span class="math">b</span> gives the
+        <strong>signed area</strong> under the curve <span class="math">y = f(x)</span>:
+      </p>
+      <div class="formula-card">
+        <p class="formula"><span class="math math-block">\int_a^b f(x)\,dx = F(b) - F(a)</span></p>
+        <p class="formula-note">
+          Where <span class="math">F</span> is any antiderivative of <span class="math">f</span>.
+          Notation: <span class="math">\bigl[F(x)\bigr]_a^b = F(b) - F(a)</span>.
+        </p>
+      </div>
+
+      <h3>Integration techniques (intro level)</h3>
+      <ul class="note-list">
+        <li><strong>Substitution (u-sub):</strong> pick <span class="math">u = g(x)</span>, find <span class="math">du</span>, rewrite the integral in terms of <span class="math">u</span>.</li>
+        <li><strong>Area between curves:</strong> <span class="math">\int_a^b [\text{top} - \text{bottom}]\,dx</span> on the interval where they cross.</li>
+      </ul>
+    </section>
+
+    <section id="ftc" class="note-section">
+      <h2>4. Fundamental Theorem of Calculus</h2>
+      <p>The FTC links derivatives and integrals — the two halves of calculus.</p>
+
+      <div class="concept-box">
+        <h3>Part 1</h3>
+        <p class="formula"><span class="math math-block">\text{If } F(x) = \int_a^x f(t)\,dt, \text{ then } F'(x) = f(x).</span></p>
+        <p>Differentiating an accumulation function gives you back the original rate function.</p>
+      </div>
+
+      <div class="concept-box">
+        <h3>Part 2</h3>
+        <p class="formula"><span class="math math-block">\int_a^b f(x)\,dx = F(b) - F(a)</span></p>
+        <p>Where <span class="math">F' = f</span>. This is how we evaluate most definite integrals in practice.</p>
+      </div>
+    </section>
+
+    <section id="examples" class="note-section">
+      <h2>5. Worked examples</h2>
+
+      <article class="example-box">
+        <h3>Example A — Limit by factoring</h3>
+        <p><strong>Find</strong> <span class="math">\lim\limits_{x \to 2} \frac{x^2 - 4}{x - 2}</span></p>
+        <ol class="solution-steps">
+          <li>Direct substitution gives <span class="math">\frac{0}{0}</span> → indeterminate. Factor the numerator.</li>
+          <li><span class="math">x^2 - 4 = (x-2)(x+2)</span>, so the fraction becomes <span class="math">x+2</span> for <span class="math">x \neq 2</span>.</li>
+          <li><span class="math">\lim_{x \to 2} (x+2) = 4</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example B — Chain rule</h3>
+        <p><strong>Differentiate</strong> <span class="math">y = (3x^2 + 1)^5</span></p>
+        <ol class="solution-steps">
+          <li>Outer: <span class="math">u^5 \to 5u^4</span>. Inner: <span class="math">u = 3x^2+1 \to 6x</span>.</li>
+          <li><span class="math">y' = 5(3x^2+1)^4 \cdot 6x = 30x(3x^2+1)^4</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example C — Definite integral</h3>
+        <p><strong>Evaluate</strong> <span class="math">\displaystyle \int_0^2 (2x+1)\,dx</span></p>
+        <ol class="solution-steps">
+          <li>Antiderivative: <span class="math">x^2 + x</span></li>
+          <li><span class="math">\bigl[x^2+x\bigr]_0^2 = (4+2) - 0 = 6</span></li>
+        </ol>
+      </article>
+
+      <article class="example-box">
+        <h3>Example D — u-substitution</h3>
+        <p><strong>Find</strong> <span class="math">\int 2x\cos(x^2)\,dx</span></p>
+        <ol class="solution-steps">
+          <li>Let <span class="math">u = x^2</span>, then <span class="math">du = 2x\,dx</span> — the integrand is <span class="math">\cos(u)\,du</span>.</li>
+          <li><span class="math">\int \cos(u)\,du = \sin u + C = \sin(x^2) + C</span></li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="mistakes" class="note-section">
+      <h2>6. Common mistakes</h2>
+      <ul class="mistake-list">
+        <li>
+          <strong>Forgetting <span class="math">+\,C</span></strong> after an indefinite integral. Every antiderivative family differs by a constant.
+        </li>
+        <li>
+          <strong>Plugging in before simplifying</strong> on limits. If you get <span class="math">\frac{0}{0}</span>, try factoring, conjugates, or known limits first.
+        </li>
+        <li>
+          <strong>Chain rule slip:</strong> <span class="math">\frac{d}{dx}\sin(3x) = 3\cos(3x)</span>, not <span class="math">\cos(3x)</span>.
+        </li>
+        <li>
+          <strong>Wrong bounds after u-sub:</strong> either convert limits to <span class="math">u</span>, or substitute back to <span class="math">x</span> before evaluating.
+        </li>
+        <li>
+          <strong>Confusing average vs instantaneous rate:</strong> slope of secant line <span class="math">\neq</span> derivative unless you take the limit.
+        </li>
+      </ul>
+    </section>
+
+    <footer class="topic-footer">
+      <a class="btn btn-ghost" href="../index.html">← Back to all topics</a>
+      <button type="button" class="btn btn-ghost" id="theme-toggle" aria-pressed="false">
+        Toggle theme
+      </button>
+    </footer>
+  </main>
+
+  <footer class="site-footer">
+    <p>Calculus notes · <span id="year"></span></p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin></script>
+  <script defer src="../math.js"></script>
+  <script defer src="../script.js"></script>
+</body>
+</html>
